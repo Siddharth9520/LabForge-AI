@@ -1,0 +1,23 @@
+# LabForge AI — Python dependencies
+# Python 3.11+
+# Install: pip install -r requirements.txt
+
+# ── Core web framework ────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── HTTP client with retry support ───────────────────────────
+requests>=2.31.0
+urllib3>=2.0.0
+
+# ── Environment variable management ──────────────────────────
+python-dotenv>=1.0.0
+
+# ── PDF generation ────────────────────────────────────────────
+fpdf2>=2.7.9
+
+# ── PDF text extraction (used in tests / verification) ───────
+pypdf>=4.0.0
+
+# ── Type hints / data classes (stdlib in 3.11, listed for clarity) ─
+# dataclasses — stdlib
+# typing     — stdlib
